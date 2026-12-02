@@ -123,7 +123,7 @@
 
 ![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-3.6%20million%20lines%20of%20code-blue)
 
-**I'm a Night 🦉** 
+<!-- **I'm a Night 🦉** 
 
 ```text
 🌞 Morning                280 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   06.64 % 
@@ -171,6 +171,9 @@ Assembly                 1 repo              ░░░░░░░░░░░�
 
 
  Last Updated on 01/11/2026 19:29:06 UTC
+ 
+ -->
+ 
 <!--END_SECTION:waka-->
 
 <!-- Profile 3D Dark/Light Mode -->
